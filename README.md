@@ -18,7 +18,7 @@
 - ⚛️ No front, estudo **HTML, CSS, JavaScript, React e Node.js**
 - 🎨 Também atuo com **UI/UX no Figma** <!-- ✏️ ex.: "no projeto Conecta Irecê" — remova se preferir -->
 - 🌱 Aprendendo agora: arquitetura *package-by-feature*, autenticação com JWT e testes com Mockito
-- 📍 Irecê, Bahia – Brasil
+- 📍 São Gabriel, Bahia – Brasil
 
 ---
 
