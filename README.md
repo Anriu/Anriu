@@ -1,7 +1,7 @@
 <!-- ============ BANNER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:7C3AED&height=180&section=header&text=Olá,%20eu%20sou%20o%20Anriu%20👋&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Estudante%20de%20ADS%20·%20Backend%20Java%20%26%20UI/UX&descSize=16&descAlignY=60" width="100%" alt="Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,100:7C3AED&height=180&section=header&text=Anriu%20Oliveira&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Estudante%20de%20ADS%20-%20Back-end%20Java%20e%20UI%2FUX&descSize=16&descAlignY=60" width="100%" alt="Banner"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=7C3AED&center=true&vCenter=true&width=520&lines=Java+%2B+Spring+Boot+no+back-end;React+e+Node.js+no+front-end;PostgreSQL+como+banco+principal;Desenhando+interfaces+no+Figma" alt="Typing SVG"/>
@@ -61,8 +61,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Anriu&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=3B82F6&text_color=C9D1D9&ring_color=7C3AED&locale=pt-br">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anriu&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=FFFFFF&title_color=6D28D9&icon_color=2563EB&text_color=24292F&ring_color=7C3AED&locale=pt-br" alt="GitHub Stats"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Anriu&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=A78BFA&icon_color=3B82F6&text_color=C9D1D9&ring_color=7C3AED&locale=pt-br">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anriu&show_icons=true&hide_border=true&rank_icon=github&bg_color=FFFFFF&title_color=6D28D9&icon_color=2563EB&text_color=24292F&ring_color=7C3AED&locale=pt-br" alt="GitHub Stats"/>
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Anriu&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&locale=pt-br">
