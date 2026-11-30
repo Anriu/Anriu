@@ -101,10 +101,10 @@
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anriu&repo=prg03spring&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&icon_color=2563EB&text_color=24292F" alt="prg03spring"/>
   </picture>
 </a>
-<a href="https://github.com/Ianqrzz/EcoCiclo-BackEnd-2026.2">
+<a href="https://github.com/Anriu/ListaBancoDeDados2">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Ianqrzz&repo=EcoCiclo-BackEnd-2026.2&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=3B82F6&text_color=C9D1D9">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ianqrzz&repo=EcoCiclo-BackEnd-2026.2&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&icon_color=2563EB&text_color=24292F" alt="EcoCiclo - Back-end"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Anriu&repo=ListaBancoDeDados2&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=3B82F6&text_color=C9D1D9">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Anriu&repo=ListaBancoDeDados2&hide_border=true&bg_color=FFFFFF&title_color=6D28D9&icon_color=2563EB&text_color=24292F" alt="Lista Banco de Dados 2"/>
   </picture>
 </a>
 
